@@ -1,12 +1,22 @@
-# Arun Vithyasegar
+# Hi, I’m Arun
 
-**Business & product analytics · Workflow automation · Chennai, India**
+I build dashboards and tools for teams working in agriculture, insurance and startup operations. At Anna Incubator, I help founders track their applications from first enquiry to committee review.
 
-[Portfolio](https://arunvithyasegar.in) · [LinkedIn](https://www.linkedin.com/in/varun7582/) · [Repositories](https://github.com/arunvithyasegar?tab=repositories)
+## Current focus
 
-I started in agriculture, worked on insurance workflows and now help founders at **Anna Incubator**. I build tools for decisions like this one.
+- [Event Lead CRM](https://github.com/arunvithyasegar/expo-leads-converter) — I built this for our team at ETM 2026 in Goa to turn booth conversations into scheduled follow-ups.
+- [UN Trade](https://github.com/arunvithyasegar/UN_Trade) — I compare export growth and volatility across countries using nine years of UN Comtrade data on electrical machinery.
+- [News Sentiment Analysis](https://github.com/arunvithyasegar/News_sentiment_Analysis) — I use Python and Streamlit to explore how business headlines cover electronics, semiconductors and manufacturing.
+- [Personal site](https://github.com/arunvithyasegar/arunvithyasegar.github.io) — The source for [arunvithyasegar.in](https://arunvithyasegar.in).
 
-## Which market would you pick?
+## Interests
+
+- Product analytics and workflow automation
+- Agricultural supply chains and international trade
+- Startup operations
+
+<details>
+<summary><b>Try a market selection exercise</b> · Two markets, same growth. Which would you choose?</summary>
 
 You need a predictable export market for next year’s production plan. Both markets grew 40% over four years. **Pick one below to reveal the trade-off.**
 
@@ -28,36 +38,13 @@ You need a predictable export market for next year’s production plan. Both mar
 
 [Explore the real UN Comtrade analysis →](https://github.com/arunvithyasegar/UN_Trade) · HS 85 electrical machinery · 2016–2024
 
-## Project activity
+</details>
 
-Select a badge to see the latest commits.
+<details>
+<summary>Latest project activity</summary>
 
 [![Trade latest commit](https://img.shields.io/github/last-commit/arunvithyasegar/UN_Trade?style=flat-square&label=Trade&color=087f76)](https://github.com/arunvithyasegar/UN_Trade/commits/) [![CRM latest commit](https://img.shields.io/github/last-commit/arunvithyasegar/expo-leads-converter?style=flat-square&label=CRM&color=087f76)](https://github.com/arunvithyasegar/expo-leads-converter/commits/) [![News latest commit](https://img.shields.io/github/last-commit/arunvithyasegar/News_sentiment_Analysis?style=flat-square&label=News&color=087f76)](https://github.com/arunvithyasegar/News_sentiment_Analysis/commits/)
 
-<details>
-<summary><b>Event lead CRM</b> · Who needs a follow-up today?</summary>
-
-I built this tool for Anna Incubator’s team at ETM 2026 in Goa. Staff can capture a booth conversation, schedule a meeting and see overdue leads. A funnel shows how many conversations become opportunities.
-
-[Explore the JavaScript CRM →](https://github.com/arunvithyasegar/expo-leads-converter)
-
 </details>
 
-<details>
-<summary><b>Business news sentiment</b> · How does coverage differ across industries?</summary>
-
-I collected headlines from business news feeds and used VADER to score their tone across electronics, semiconductors and manufacturing. The Streamlit dashboard lets readers compare how the press covers each sector.
-
-[Explore the Python project →](https://github.com/arunvithyasegar/News_sentiment_Analysis)
-
-</details>
-
-## How I work
-
-| Task | Tools and methods |
-| --- | --- |
-| Map a process and test changes with users | BPMN, user stories, acceptance testing |
-| Clean and connect data | PostgreSQL, Python, pandas, Power Query |
-| Build dashboards and reporting tools | Power BI, DAX, Tableau, Streamlit |
-
-I’m especially interested in **agricultural supply chains, startup operations and product analytics**. [Connect with me on LinkedIn](https://www.linkedin.com/in/varun7582/).
+[Website](https://arunvithyasegar.in) · [LinkedIn](https://www.linkedin.com/in/varun7582/) · [X](https://x.com/arunvith)
