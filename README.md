@@ -1,19 +1,27 @@
-# Hi, I’m Arun
+```text
+    _    ____  _   _ _   _
+   / \  |  _ \| | | | \ | |
+  / _ \ | |_) | | | |  \| |
+ / ___ \|  _ <| |_| | |\  |
+/_/   \_\_| \_\\___/|_| \_|
 
-I build dashboards and tools for teams working in agriculture, insurance and startup operations. At Anna Incubator, I help founders track their applications from first enquiry to committee review.
+$ whoami
+Arun Vithyasegar  /  Chennai, India
+```
 
-## Current focus
+I’m a Senior Associate at [Anna Incubator](https://annaincubator.org/). I help screen startups, track founder enquiries and build monthly dashboards. I also use Python to find companies in public registration data.
 
-- [Event Lead CRM](https://github.com/arunvithyasegar/expo-leads-converter) — I built this for our team at ETM 2026 in Goa to turn booth conversations into scheduled follow-ups.
-- [UN Trade](https://github.com/arunvithyasegar/UN_Trade) — I compare export growth and volatility across countries using nine years of UN Comtrade data on electrical machinery.
-- [News Sentiment Analysis](https://github.com/arunvithyasegar/News_sentiment_Analysis) — I use Python and Streamlit to explore how business headlines cover electronics, semiconductors and manufacturing.
-- [Personal site](https://github.com/arunvithyasegar/arunvithyasegar.github.io) — The source for [arunvithyasegar.in](https://arunvithyasegar.in).
+My background is in agriculture. I’ve worked on supply chains, health technology and the processes that take a founder from first enquiry to committee review.
 
-## Interests
+[Portfolio](https://arunvithyasegar.in) · [Writing](https://arunvithyasegar.in/writing) · [Résumé](https://arunvithyasegar.in/resume) · [LinkedIn](https://linkedin.com/in/varun7582) · [Contact](https://arunvithyasegar.in/contact)
 
-- Product analytics and workflow automation
-- Agricultural supply chains and international trade
-- Startup operations
+## `~/projects`
+
+**[UN Trade](https://github.com/arunvithyasegar/UN_Trade)** · [Streamlit dashboard](https://electronictradedashboard.streamlit.app/)  
+Which countries grew their electrical machinery exports consistently? I compared growth and volatility across nine years of UN Comtrade data.
+
+**[News Sentiment Analysis](https://github.com/arunvithyasegar/News_sentiment_Analysis)** · [Streamlit dashboard](https://newssentimentanalysis.streamlit.app/)  
+I used Python and VADER to compare the tone of business headlines across electronics, semiconductors and manufacturing.
 
 <details>
 <summary><b>Try a market selection exercise</b> · Two markets, same growth. Which would you choose?</summary>
@@ -40,6 +48,26 @@ You need a predictable export market for next year’s production plan. Both mar
 
 </details>
 
+### Agriculture
+
+- [Agricultural Market Price Prediction](https://arunvithyasegar.in/projects) — An exploratory model using past prices, weather and economic indicators.
+- [Farm Management Dashboard](https://arunvithyasegar.in/projects) — A Power BI design for comparing farm inputs, output and profitability.
+- [Global Rice Production](https://www.kaggle.com/code/arunvithyasegar/rice-production-by-country-from-1961-to-2021) — A Kaggle notebook comparing yield and harvested area across countries from 1961 to 2021.
+- [Crop Production in India](https://www.kaggle.com/code/arunvithyasegar/crop-production-statistics-india) — A geographic analysis of regional differences in crop productivity.
+
+<details>
+<summary><b>$ cat background.md</b> · Experience, education and tools</summary>
+
+I work at AIC–Anna University Incubation Foundation. My earlier roles include business analysis at Agathium and payAgri and internships at Rubus Digitals and StartupTN. I studied B.Sc. (Hons.) Agriculture at Tamil Nadu Agricultural University.
+
+- **Analysis** — SQL, Python, pandas, NumPy and Excel
+- **Visualisation** — Power BI, Matplotlib, Seaborn and Plotly
+- **Operations** — Requirements gathering, stakeholder management and process improvement
+
+[Full résumé](https://arunvithyasegar.in/resume) · [Expertise](https://arunvithyasegar.in/services) · [Case studies](https://arunvithyasegar.in/case-studies)
+
+</details>
+
 <details>
 <summary>Latest project activity</summary>
 
@@ -47,4 +75,4 @@ You need a predictable export market for next year’s production plan. Both mar
 
 </details>
 
-[Website](https://arunvithyasegar.in) · [LinkedIn](https://www.linkedin.com/in/varun7582/) · [X](https://x.com/arunvith)
+[Portfolio source](https://github.com/arunvithyasegar/arunvithyasegar.github.io) · [Startup ecosystem](https://arunvithyasegar.in/startup-ecosystem) · [X](https://x.com/arunvith)
