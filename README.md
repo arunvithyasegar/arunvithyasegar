@@ -4,21 +4,53 @@
 
 [Portfolio](https://arunvithyasegar.in) · [LinkedIn](https://www.linkedin.com/in/varun7582/) · [Repositories](https://github.com/arunvithyasegar?tab=repositories)
 
-I build tools that help teams decide what to do next. At **Anna Incubator**, I work with founders and track startup applications from first enquiry to committee review. My earlier work in agriculture and insurance taught me to start with the people doing the work and the decisions they make every day.
+I started in agriculture, worked on insurance workflows and now help founders at **Anna Incubator**. I build tools for decisions like this one.
 
-## Featured projects
+## Which market would you pick?
 
-### [Event lead CRM](https://github.com/arunvithyasegar/expo-leads-converter) · JavaScript
+You need a predictable export market for next year’s production plan. Both markets grew 40% over four years. **Pick one below to reveal the trade-off.**
 
-**Who needs a follow-up today?** I built this CRM for Anna Incubator’s team at ETM 2026 in Goa. Staff can capture a conversation at the booth, schedule a meeting and see which leads are overdue. A funnel shows how many conversations become opportunities.
+![Illustrative annual indices. A rises from 100 to 110, 120, 130 and 140. B moves from 100 to 145, 85, 160 and 140.](https://raw.githubusercontent.com/arunvithyasegar/arunvithyasegar/HEAD/market-choice.svg)
 
-### [Electrical machinery exports](https://github.com/arunvithyasegar/UN_Trade) · Python · Jupyter
+<details>
+<summary><b>Choose Market A</b></summary>
 
-**Which exporters grew consistently?** I used nine years of UN Comtrade data (2016–2024) to compare growth and volatility across countries in HS 85. Looking at both measures helps distinguish steady gains from a sharp jump in a single year.
+**My pick for a fixed production plan.** A gained 10 index points every year. Both markets compounded at about 8.8% annually, so ranking them by growth alone would hide the difference in risk.
 
-### [Business news sentiment](https://github.com/arunvithyasegar/News_sentiment_Analysis) · Python · VADER · Streamlit
+</details>
 
-**How does coverage differ across industries?** I collected headlines from business news feeds and scored their tone across electronics, semiconductors and manufacturing. The dashboard lets readers explore media sentiment separately from the trade figures above.
+<details>
+<summary><b>Choose Market B</b></summary>
+
+**I’d want flexible capacity.** B fell 41% from 145 to 85, then rebounded 88% to 160. Before committing to a fixed volume, I’d check whether one large buyer drove those swings.
+
+</details>
+
+[Explore the real UN Comtrade analysis →](https://github.com/arunvithyasegar/UN_Trade) · HS 85 electrical machinery · 2016–2024
+
+## Project activity
+
+Select a badge to see the latest commits.
+
+[![Trade latest commit](https://img.shields.io/github/last-commit/arunvithyasegar/UN_Trade?style=flat-square&label=Trade&color=087f76)](https://github.com/arunvithyasegar/UN_Trade/commits/) [![CRM latest commit](https://img.shields.io/github/last-commit/arunvithyasegar/expo-leads-converter?style=flat-square&label=CRM&color=087f76)](https://github.com/arunvithyasegar/expo-leads-converter/commits/) [![News latest commit](https://img.shields.io/github/last-commit/arunvithyasegar/News_sentiment_Analysis?style=flat-square&label=News&color=087f76)](https://github.com/arunvithyasegar/News_sentiment_Analysis/commits/)
+
+<details>
+<summary><b>Event lead CRM</b> · Who needs a follow-up today?</summary>
+
+I built this tool for Anna Incubator’s team at ETM 2026 in Goa. Staff can capture a booth conversation, schedule a meeting and see overdue leads. A funnel shows how many conversations become opportunities.
+
+[Explore the JavaScript CRM →](https://github.com/arunvithyasegar/expo-leads-converter)
+
+</details>
+
+<details>
+<summary><b>Business news sentiment</b> · How does coverage differ across industries?</summary>
+
+I collected headlines from business news feeds and used VADER to score their tone across electronics, semiconductors and manufacturing. The Streamlit dashboard lets readers compare how the press covers each sector.
+
+[Explore the Python project →](https://github.com/arunvithyasegar/News_sentiment_Analysis)
+
+</details>
 
 ## How I work
 
