@@ -1,13 +1,4 @@
-```text
-    _    ____  _   _ _   _
-   / \  |  _ \| | | | \ | |
-  / _ \ | |_) | | | |  \| |
- / ___ \|  _ <| |_| | |\  |
-/_/   \_\_| \_\\___/|_| \_|
-
-$ whoami
-Arun Vithyasegar  /  Chennai, India
-```
+![Arun Vithyasegar · Chennai, India — Startup operations, trade and agriculture](https://raw.githubusercontent.com/arunvithyasegar/arunvithyasegar/HEAD/terminal.svg)
 
 I’m a Senior Associate at [Anna Incubator](https://annaincubator.org/). I help screen startups, track founder enquiries and build monthly dashboards. I also use Python to find companies in public registration data.
 
