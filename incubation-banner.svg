@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 224" width="830" height="224" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Arun Vithyasegar</title>
+  <desc id="desc">A pixel-art seedling next to an animated bar chart. Senior Associate, Incubation at Anna Incubator in Chennai, India.</desc>
+  <style>
+    .panel { fill: #edf7f0; stroke: #b7d5c1; }
+    .tile { fill: #d9eee0; }
+    .ink { fill: #13372c; }
+    .muted { fill: #386354; }
+    .accent { fill: #187653; }
+    .grid { stroke: #a9cdb8; }
+    .bar { transform-box: fill-box; transform-origin: center bottom; animation: grow 1.05s ease-out both; }
+    .bar-b { animation-delay: .12s; }
+    .bar-c { animation-delay: .24s; }
+    .bar-d { animation-delay: .36s; }
+    @keyframes grow { from { transform: scaleY(.15); } to { transform: scaleY(1); } }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #10251e; stroke: #365e4e; }
+      .tile { fill: #18392e; }
+      .ink { fill: #e5f7eb; }
+      .muted { fill: #adcfbc; }
+      .accent { fill: #75d9a5; }
+      .grid { stroke: #43715e; }
+    }
+    @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+  </style>
+  <rect class="panel" x="1" y="1" width="828" height="222" rx="20" stroke-width="2"/>
+  <rect class="tile" x="28" y="28" width="150" height="168" rx="14"/>
+  <g shape-rendering="crispEdges">
+    <path class="grid" d="M46 150H160 M46 125H160 M46 100H160" fill="none"/>
+    <g class="accent">
+      <rect class="bar" x="49" y="132" width="14" height="18"/>
+      <rect class="bar bar-b" x="72" y="121" width="14" height="29"/>
+      <rect class="bar bar-c" x="95" y="109" width="14" height="41"/>
+      <rect class="bar bar-d" x="118" y="94" width="14" height="56"/>
+    </g>
+    <path class="ink" d="M138 90h7V67h8v-7h9V48h-13v6h-7v12h-6v-7h-13v12h7v6h8z"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text class="accent" x="207" y="66" font-size="18" font-weight="700">CHENNAI, INDIA</text>
+    <text class="ink" x="207" y="114" font-size="38" font-weight="700">Hi, I’m Arun Vithyasegar.</text>
+    <text class="muted" x="207" y="151" font-size="21">Senior Associate, Incubation · Anna Incubator</text>
+    <text class="muted" x="207" y="177" font-size="19">Startup operations, data and research</text>
+  </g>
+</svg>
